@@ -52,7 +52,7 @@ A responsive, browser-based music discovery and playback interface built with va
 - **Stack:** HTML5, CSS3, JavaScript
 - **Features:** Artist and song browsing, artist-based filtering, search, responsive navigation, dynamic content rendering, and audio playback controls
 - **Focus:** DOM manipulation, event handling, responsive UI, and client-side interaction
-- [Source code](https://github.com/alag-aasmaan-72/Vybe-Music-app) · [Live application](https://vybeapp-4imz9dfki-be-pro2.vercel.app/)
+- [Source code](https://github.com/alag-aasmaan-72/Vybe-Music-app) · [Live application](https://vybeapp-cqqshu8de-be-pro2.vercel.app/)
 
 ---
 
