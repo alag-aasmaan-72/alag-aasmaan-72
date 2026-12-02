@@ -2,7 +2,7 @@
 
 **Robotics Engineer | Software Developer**
 
-I build practical systems across robotics, embedded engineering, control systems, computer vision, and full-stack software. My interests span low-level hardware control and intelligent sensing through to scalable backend services and user-facing applications.
+I build practical systems across robotics, embedded engineering, control systems, computer vision, and full-stack software. My interests span low-level hardware control and intelligent sensing through to backend services and user-facing applications.
 
 ---
 
@@ -46,6 +46,13 @@ A full-stack authentication application with secure session handling and email-b
 - **Stack:** React, Vite, Node.js, Express, MongoDB, JWT, Nodemailer
 - **Features:** Registration, login, HTTP-only cookie authentication, OTP email verification, and password reset
 - [Source code](https://github.com/alag-aasmaan-72/authentication) · [Live application](https://authentication-frontend-0fep.onrender.com/)
+
+### VYBE — Music Web Application
+A responsive, browser-based music discovery and playback interface built with vanilla web technologies.
+- **Stack:** HTML5, CSS3, JavaScript
+- **Features:** Artist and song browsing, artist-based filtering, search, responsive navigation, dynamic content rendering, and audio playback controls
+- **Focus:** DOM manipulation, event handling, responsive UI, and client-side interaction
+- [Source code](https://github.com/alag-aasmaan-72/Vybe-Music-app) · [Live application](https://vybeapp-4imz9dfki-be-pro2.vercel.app/)
 
 ---
 
