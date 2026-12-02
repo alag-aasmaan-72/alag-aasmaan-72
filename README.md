@@ -2,9 +2,7 @@
 
 **Robotics Engineer | Software Developer**
 
-I work across robotics, embedded systems, control engineering, computer vision, and full-stack development. I enjoy building practical systems—from feedback-controlled robots and vision pipelines to secure backend services and web applications.
-
-[GitHub](https://github.com/alag-aasmaan-72) · [Authentication Platform — Live Demo](https://authentication-frontend-0fep.onrender.com/)
+I build practical systems across robotics, embedded engineering, control systems, computer vision, and full-stack software. My interests span low-level hardware control and intelligent sensing through to scalable backend services and user-facing applications.
 
 ---
 
@@ -13,14 +11,14 @@ I work across robotics, embedded systems, control engineering, computer vision, 
 | Domain | Skills and technologies |
 |---|---|
 | **Programming languages** | C++, Python, JavaScript |
-| **Frontend development** | React, HTML5, CSS3, Tailwind CSS, Vite, React Router |
-| **Backend development** | Node.js, Express.js, REST API design, middleware, Nodemailer |
+| **Frontend engineering** | React, HTML5, CSS3, Tailwind CSS, Vite, React Router |
+| **Backend engineering** | Node.js, Express.js, REST APIs, middleware, Nodemailer |
 | **Databases & caching** | MongoDB, Mongoose, Redis |
 | **Authentication & security** | JWT, HTTP-only cookies, bcrypt, OTP/email verification, password recovery, CORS |
 | **Robotics & embedded systems** | Arduino, ESP32, MPU6050, encoders, DC motors, motor drivers, sensor integration |
 | **Control engineering** | PID control, feedback systems, system modelling, rotary inverted pendulum, balancing systems |
 | **Computer vision** | OpenCV, YOLO, ArUco marker detection, image processing |
-| **Simulation & development tools** | CoppeliaSim, Git, GitHub, Miniconda |
+| **Engineering tools** | CoppeliaSim, Git, GitHub, Miniconda |
 
 ---
 
@@ -77,4 +75,4 @@ Robotics · Embedded Systems · Control Systems · Computer Vision · Backend En
 
 ## Connect
 
-- **GitHub:** [alag-aasmaan-72](https://github.com/alag-aasmaan-72)
+[GitHub Profile](https://github.com/alag-aasmaan-72)
