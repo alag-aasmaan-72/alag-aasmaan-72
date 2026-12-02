@@ -1,37 +1,53 @@
 # Aman Kumar Yadav
 
-**Robotics Engineer · Software Developer**
+**Robotics Engineer | Software Developer**
 
-I build systems at the intersection of robotics, control engineering, computer vision, and full-stack software. My work ranges from embedded control on microcontrollers to backend services and practical web applications.
+I work across robotics, embedded systems, control engineering, computer vision, and full-stack development. I enjoy building practical systems—from feedback-controlled robots and vision pipelines to secure backend services and web applications.
 
-[GitHub](https://github.com/alag-aasmaan-72) · [Authentication — Live Demo](https://authentication-frontend-0fep.onrender.com/)
+[GitHub](https://github.com/alag-aasmaan-72) · [Authentication Platform — Live Demo](https://authentication-frontend-0fep.onrender.com/)
 
 ---
 
-## Selected work
+## Technical skills
+
+| Domain | Skills and technologies |
+|---|---|
+| **Programming languages** | C++, Python, JavaScript |
+| **Frontend development** | React, HTML5, CSS3, Tailwind CSS, Vite, React Router |
+| **Backend development** | Node.js, Express.js, REST API design, middleware, Nodemailer |
+| **Databases & caching** | MongoDB, Mongoose, Redis |
+| **Authentication & security** | JWT, HTTP-only cookies, bcrypt, OTP/email verification, password recovery, CORS |
+| **Robotics & embedded systems** | Arduino, ESP32, MPU6050, encoders, DC motors, motor drivers, sensor integration |
+| **Control engineering** | PID control, feedback systems, system modelling, rotary inverted pendulum, balancing systems |
+| **Computer vision** | OpenCV, YOLO, ArUco marker detection, image processing |
+| **Simulation & development tools** | CoppeliaSim, Git, GitHub, Miniconda |
+
+---
+
+## Selected projects
 
 ### Self-Balancing Robot
-A two-wheeled self-balancing platform using inertial sensing, encoder feedback, and PID control. The project brings together embedded programming, motor control, and real-time feedback.
-- **Core:** Arduino Nano, MPU6050, encoder feedback, L298N, N20 geared motors
-- **Focus:** Angle, speed, position, and yaw control
-- [Source code](https://github.com/alag-aasmaan-72/Self_Balancing_Bot) · [Working demo](https://youtu.be/sd5czkbGNCQ) · [Simulation](https://youtu.be/iw0P3ig_0qQ)
+A two-wheeled robot that maintains its balance using inertial sensing, encoder feedback, and closed-loop PID control.
+- **Hardware:** Arduino Nano, MPU6050, encoder-equipped N20 motors, L298N motor driver
+- **Engineering focus:** Angle, speed, position, and yaw control
+- [Source code](https://github.com/alag-aasmaan-72/Self_Balancing_Bot) · [Working demonstration](https://youtu.be/sd5czkbGNCQ) · [Simulation](https://youtu.be/iw0P3ig_0qQ)
 
 ### Rotary Inverted Pendulum
-A control-systems project focused on the modelling and simulation of an inherently unstable system.
-- **Focus:** System dynamics, feedback control, and stabilisation
-- [Source code](https://github.com/alag-aasmaan-72/Rotatory-Inverted-Pendulum) · [Simulation demo](https://youtu.be/UPVvpXi-HkM)
+A control engineering project based on modelling and stabilising an inherently unstable mechanical system.
+- **Focus:** System dynamics, feedback control, and simulation
+- [Source code](https://github.com/alag-aasmaan-72/Rotatory-Inverted-Pendulum) · [Simulation demonstration](https://youtu.be/UPVvpXi-HkM)
 
 ### CRM Ticket Management API
-A role-based support-ticket backend with customer, engineer, and administrator workflows.
-- **Core:** Node.js, Express, MongoDB, Mongoose, JWT, Redis integration
-- **Features:** Ticket lifecycle, discussions, authentication, and role-based access
+A role-based backend for managing support tickets and conversations across customer, engineer, and administrator roles.
+- **Stack:** Node.js, Express, MongoDB, Mongoose, JWT, Redis integration
+- **Features:** Ticket management, discussions, authentication, and role-based access
 - [Source code](https://github.com/alag-aasmaan-72/CRM-Ticket-Management)
 
 ### Authentication Platform
-A full-stack authentication application with email verification and password recovery.
-- **Core:** React, Vite, Node.js, Express, MongoDB, JWT, Nodemailer
-- **Features:** Registration, login, HTTP-only cookie sessions, OTP email verification, password reset
-- [Source code](https://github.com/alag-aasmaan-72/authentication) · [Live demo](https://authentication-frontend-0fep.onrender.com/)
+A full-stack authentication application with secure session handling and email-based account workflows.
+- **Stack:** React, Vite, Node.js, Express, MongoDB, JWT, Nodemailer
+- **Features:** Registration, login, HTTP-only cookie authentication, OTP email verification, and password reset
+- [Source code](https://github.com/alag-aasmaan-72/authentication) · [Live application](https://authentication-frontend-0fep.onrender.com/)
 
 ---
 
@@ -44,28 +60,21 @@ Worked on robotics engineering projects involving embedded systems, sensing, act
 
 ---
 
-## Technical areas
+## Additional projects
 
-| Area | Technologies |
-|---|---|
-| Robotics & embedded | Arduino, ESP32, C++, sensors, motor drivers, encoders |
-| Control systems | PID control, feedback systems, system modelling |
-| Computer vision | OpenCV, YOLO, ArUco |
-| Backend | Node.js, Express, REST APIs, MongoDB, Mongoose, JWT |
-| Frontend | React, JavaScript, HTML, CSS, Tailwind CSS |
-| Programming | C++, Python, JavaScript |
-
----
-
-## More projects
-
-- [Robotic Arm](https://github.com/alag-aasmaan-72/The_Robotic_Arm-) — mechanical and robotic manipulation project
-- [OpenCV Coordinates](https://github.com/alag-aasmaan-72/OpenCV---Coordinates-of-object) — computer-vision-based object coordinate detection
+- [Robotic Arm](https://github.com/alag-aasmaan-72/The_Robotic_Arm-) — robotic manipulation project
+- [OpenCV Coordinates](https://github.com/alag-aasmaan-72/OpenCV---Coordinates-of-object) — object coordinate detection using computer vision
 - [IdeaForge API](https://github.com/alag-aasmaan-72/IdeaForge-API)
 - [Frontend Projects](https://github.com/alag-aasmaan-72/Frontend-project-)
 
 ---
 
-## Contact
+## Areas of interest
 
-The best way to reach me is through [GitHub](https://github.com/alag-aasmaan-72).
+Robotics · Embedded Systems · Control Systems · Computer Vision · Backend Engineering · Full-Stack Development
+
+---
+
+## Connect
+
+- **GitHub:** [alag-aasmaan-72](https://github.com/alag-aasmaan-72)
